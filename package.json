@@ -4,12 +4,19 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "start" : "node app.js",
-    "test" : "node test.js"
+    "start": "node app.js",
+    "test": "node test.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
-  
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyas-poojar/CI_NODE_APP.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shreyas-poojar/CI_NODE_APP/issues"
+  },
+  "homepage": "https://github.com/shreyas-poojar/CI_NODE_APP#readme"
 }
